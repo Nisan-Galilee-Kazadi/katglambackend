@@ -56,3 +56,5 @@ app.listen(port, () => {
 module.exports = app;
 
 
+const seedRoutes = require('./routes/seed.routes');
+app.use('/api/seed', seedRoutes);
