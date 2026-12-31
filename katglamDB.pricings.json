@@ -1,0 +1,251 @@
+[{
+  "_id": {
+    "$oid": "695faba4a4e7292f24d90493"
+  },
+  "__v": 0,
+  "name": "Maquillage Civil",
+  "price": "40$",
+  "category": "wedding",
+  "isPackage": false,
+  "packageIncludes": [],
+  "featured": false,
+  "order": 3,
+  "createdAt": "2026-01-08T13:05:40.394Z",
+  "updatedAt": "2026-01-08T13:05:40.394Z"
+},
+{
+  "_id": {
+    "$oid": "695faba4a4e7292f24d90496"
+  },
+  "__v": 0,
+  "name": "Retouche",
+  "price": "25$",
+  "category": "wedding",
+  "isPackage": false,
+  "packageIncludes": [],
+  "featured": false,
+  "order": 6,
+  "createdAt": "2026-01-08T13:05:40.395Z",
+  "updatedAt": "2026-01-08T13:05:40.395Z"
+},
+{
+  "_id": {
+    "$oid": "695faba4a4e7292f24d904a0"
+  },
+  "__v": 0,
+  "name": "La Retouche",
+  "price": "10$",
+  "description": "Une retouche rapide pour raviver votre maquillage et rester impeccable toute la journée.",
+  "category": "general",
+  "isPackage": false,
+  "packageIncludes": [],
+  "featured": false,
+  "order": 8,
+  "createdAt": "2026-01-08T13:05:40.396Z",
+  "updatedAt": "2026-01-08T13:05:40.396Z"
+},
+{
+  "_id": {
+    "$oid": "695faba4a4e7292f24d90492"
+  },
+  "__v": 0,
+  "name": "Maquillage Photo Save The Date",
+  "price": "20$",
+  "category": "wedding",
+  "isPackage": false,
+  "packageIncludes": [],
+  "featured": false,
+  "order": 2,
+  "createdAt": "2026-01-08T13:05:40.394Z",
+  "updatedAt": "2026-01-08T13:05:40.394Z"
+},
+{
+  "_id": {
+    "$oid": "695faba4a4e7292f24d9049c"
+  },
+  "__v": 0,
+  "name": "Maquillage Nude (Soirée)",
+  "price": "25$",
+  "description": "Un maquillage nude rehaussé, parfait pour briller lors de vos soirées tout en gardant un look naturel.",
+  "category": "general",
+  "isPackage": false,
+  "packageIncludes": [],
+  "featured": false,
+  "order": 4,
+  "createdAt": "2026-01-08T13:05:40.395Z",
+  "updatedAt": "2026-01-08T13:05:40.395Z"
+},
+{
+  "_id": {
+    "$oid": "695faba4a4e7292f24d90491"
+  },
+  "__v": 0,
+  "name": "Maquillage Predot",
+  "price": "37$",
+  "category": "wedding",
+  "isPackage": false,
+  "packageIncludes": [],
+  "featured": false,
+  "order": 1,
+  "createdAt": "2026-01-08T13:05:40.394Z",
+  "updatedAt": {
+    "$date": "2026-12-08T19:25:22.693Z"
+  },
+  "description": ""
+},
+{
+  "_id": {
+    "$oid": "695faba4a4e7292f24d90494"
+  },
+  "__v": 0,
+  "name": "Maquillage Coutumier",
+  "price": "40$",
+  "category": "wedding",
+  "isPackage": false,
+  "packageIncludes": [],
+  "featured": false,
+  "order": 4,
+  "createdAt": "2026-01-08T13:05:40.394Z",
+  "updatedAt": "2026-01-08T13:05:40.394Z"
+},
+{
+  "_id": {
+    "$oid": "695faba4a4e7292f24d90497"
+  },
+  "__v": 0,
+  "name": "Maquillage D'essais Avant Jour-J",
+  "price": "25$",
+  "category": "wedding",
+  "isPackage": false,
+  "packageIncludes": [],
+  "featured": false,
+  "order": 7,
+  "createdAt": "2026-01-08T13:05:40.395Z",
+  "updatedAt": "2026-01-08T13:05:40.395Z"
+},
+{
+  "_id": {
+    "$oid": "695faba4a4e7292f24d9049b"
+  },
+  "__v": 0,
+  "name": "Maquillage Nude (Jour)",
+  "price": "20$",
+  "description": "Un effet \"peau nue\" sophistiqué, pour un teint frais et éclatant tout en restant discret.",
+  "category": "general",
+  "isPackage": false,
+  "packageIncludes": [],
+  "featured": false,
+  "order": 3,
+  "createdAt": "2026-01-08T13:05:40.395Z",
+  "updatedAt": "2026-01-08T13:05:40.395Z"
+},
+{
+  "_id": {
+    "$oid": "695faba4a4e7292f24d90499"
+  },
+  "__v": 0,
+  "name": "Maquillage Simple (Jour)",
+  "price": "15$",
+  "description": "Un maquillage léger et naturel, idéal pour sublimer votre beauté au quotidien.",
+  "category": "general",
+  "isPackage": false,
+  "packageIncludes": [],
+  "featured": false,
+  "order": 1,
+  "createdAt": "2026-01-08T13:05:40.395Z",
+  "updatedAt": {
+    "$date": "2026-05-02T17:26:16.567Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "695faba4a4e7292f24d9049a"
+  },
+  "__v": 0,
+  "name": "Maquillage Simple (Soirée)",
+  "price": "20$",
+  "description": "Un maquillage élégant et lumineux, parfait pour vos sorties, dîners ou événements.",
+  "category": "general",
+  "isPackage": false,
+  "packageIncludes": [],
+  "featured": false,
+  "order": 2,
+  "createdAt": "2026-01-08T13:05:40.395Z",
+  "updatedAt": "2026-01-08T13:05:40.395Z"
+},
+{
+  "_id": {
+    "$oid": "695faba4a4e7292f24d9049e"
+  },
+  "__v": 0,
+  "name": "Maquillage Événementiel",
+  "price": "25$",
+  "description": "Un maquillage sur-mesure pour vos événements spéciaux : anniversaires, galas, cérémonies.",
+  "category": "general",
+  "isPackage": false,
+  "packageIncludes": [],
+  "featured": false,
+  "order": 6,
+  "createdAt": "2026-01-08T13:05:40.396Z",
+  "updatedAt": "2026-01-08T13:05:40.396Z"
+},
+{
+  "_id": {
+    "$oid": "695faba4a4e7292f24d90495"
+  },
+  "__v": 0,
+  "name": "Maquillage Religieux (+ Retouche)",
+  "price": "70$",
+  "category": "wedding",
+  "isPackage": false,
+  "packageIncludes": [],
+  "featured": false,
+  "order": 5,
+  "createdAt": "2026-01-08T13:05:40.394Z",
+  "updatedAt": "2026-01-08T13:05:40.394Z"
+},
+{
+  "_id": {
+    "$oid": "695faba4a4e7292f24d90498"
+  },
+  "__v": 0,
+  "name": "Pack Mariée Premium",
+  "price": "135$",
+  "description": "L'expérience complète",
+  "category": "package",
+  "isPackage": true,
+  "packageIncludes": [
+    "Maquillage Civil",
+    "Maquillage Coutumier",
+    "Maquillage Religieux",
+    "Retouche Incluse"
+  ],
+  "featured": true,
+  "order": 100,
+  "createdAt": "2026-01-08T13:05:40.395Z",
+  "updatedAt": {
+    "$date": "2026-01-09T18:05:58.883Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69f63451c86ee57e6301bc5c"
+  },
+  "name": "Fete",
+  "price": "19",
+  "description": "",
+  "category": "package",
+  "isPackage": true,
+  "packageIncludes": [
+    "Fete"
+  ],
+  "featured": false,
+  "order": 1,
+  "createdAt": {
+    "$date": "2026-05-02T17:28:49.667Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-02T17:28:49.667Z"
+  },
+  "__v": 0
+}]

@@ -1,19 +1,15 @@
-const mongoose = require('mongoose');
+const { DataTypes } = require('sequelize');
+const sequelize = require('../config/db');
 
-const pricingSchema = new mongoose.Schema({
-    name: { type: String, required: true },
-    price: { type: String, required: true }, // Format: "25$"
-    description: { type: String }, // Optional description for general offers
-    category: {
-        type: String,
-        required: true,
-        enum: ['wedding', 'general', 'package'] // wedding=mariage, general=tarifs généraux, package=pack premium
-    },
-    // For packages only
-    isPackage: { type: Boolean, default: false },
-    packageIncludes: { type: [String] }, // Array of included services for packages
-    featured: { type: Boolean, default: false }, // For premium packages
-    order: { type: Number, default: 0 } // Display order
+const Pricing = sequelize.define('Pricing', {
+    name: { type: DataTypes.STRING, allowNull: false },
+    price: { type: DataTypes.STRING, allowNull: false },
+    description: { type: DataTypes.STRING },
+    category: { type: DataTypes.ENUM('wedding', 'general', 'package'), allowNull: false },
+    isPackage: { type: DataTypes.BOOLEAN, defaultValue: false },
+    packageIncludes: { type: DataTypes.JSON, defaultValue: [] },
+    featured: { type: DataTypes.BOOLEAN, defaultValue: false },
+    order: { type: DataTypes.INTEGER, defaultValue: 0 }
 }, { timestamps: true });
 
-module.exports = mongoose.model('Pricing', pricingSchema);
+module.exports = Pricing;

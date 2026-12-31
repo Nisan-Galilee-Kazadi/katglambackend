@@ -1,18 +1,19 @@
-const mongoose = require('mongoose');
+const { DataTypes } = require('sequelize');
+const sequelize = require('../config/db');
 
-const userSchema = new mongoose.Schema({
-    name: { type: String, required: true },
-    email: { type: String, required: true, unique: true },
-    password: { type: String, required: true },
-    phone: { type: String, required: true },
-    role: { type: String, enum: ['admin', 'client'], default: 'client' },
-    address: { type: String },
-    allergies: { type: String },
-    notes: { type: String },
-    regularity: { type: Number, default: 0 }, // Number of appointments
-    lastVisit: { type: Date },
-    status: { type: String, enum: ['active', 'inactive', 'blocked'], default: 'active' },
-    photo: { type: String } // URL to profile photo
+const User = sequelize.define('User', {
+    name: { type: DataTypes.STRING, allowNull: false },
+    email: { type: DataTypes.STRING, allowNull: false, unique: true },
+    password: { type: DataTypes.STRING, allowNull: false },
+    phone: { type: DataTypes.STRING, allowNull: false },
+    role: { type: DataTypes.ENUM('admin', 'client'), defaultValue: 'client' },
+    address: { type: DataTypes.STRING },
+    allergies: { type: DataTypes.STRING },
+    notes: { type: DataTypes.STRING },
+    regularity: { type: DataTypes.INTEGER, defaultValue: 0 },
+    lastVisit: { type: DataTypes.DATE },
+    status: { type: DataTypes.ENUM('active', 'inactive', 'blocked'), defaultValue: 'active' },
+    photo: { type: DataTypes.STRING }
 }, { timestamps: true });
 
-module.exports = mongoose.model('User', userSchema);
+module.exports = User;
