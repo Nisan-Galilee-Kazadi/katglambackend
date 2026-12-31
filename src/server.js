@@ -19,7 +19,7 @@ app.use(express.urlencoded({ extended: true }));
 app.use('/uploads', express.static(path.join(__dirname, '../uploads')));
 
 app.use((req, res, next) => {
-    console.log([]  );
+    console.log("[" + new Date().toISOString() + "] " + req.method + " " + req.url);
     next();
 });
 
@@ -50,7 +50,9 @@ app.use((req, res) => {
 
 const port = process.env.PORT || 10000;
 app.listen(port, () => {
-    console.log(Server is running on http://localhost:);
+    console.log("Server is running on http://localhost:" + port);
 });
 
 module.exports = app;
+
+
