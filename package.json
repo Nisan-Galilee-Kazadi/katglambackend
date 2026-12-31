@@ -126,7 +126,7 @@
     "whatwg-url": "^11.0.0"
   },
   "scripts": {
-    "start": "node src/server.js",
+    "start": "node index.js",
     "dev": "nodemon src/server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -137,3 +137,4 @@
   "author": "",
   "license": "ISC"
 }
+
