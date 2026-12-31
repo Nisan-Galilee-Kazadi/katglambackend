@@ -35,6 +35,7 @@ const dashboardRoutes = require('./routes/dashboard.routes');
 const formationRoutes = require('./routes/formation.routes');
 const realisationRoutes = require('./routes/realisation.routes');
 const pricingRoutes = require('./routes/pricing.routes');
+const seedRoutes = require('./routes/seed.routes');
 
 app.use('/api/reservations', reservationRoutes);
 app.use('/api/auth', authRoutes);
@@ -43,6 +44,7 @@ app.use('/api/dashboard', dashboardRoutes);
 app.use('/api/formations', formationRoutes);
 app.use('/api/realisations', realisationRoutes);
 app.use('/api/pricing', pricingRoutes);
+app.use('/api/seed', seedRoutes);
 
 app.use((req, res) => {
     res.status(404).json({ message: 'Route not found', path: req.url, method: req.method });
@@ -54,7 +56,3 @@ app.listen(port, () => {
 });
 
 module.exports = app;
-
-
-const seedRoutes = require('./routes/seed.routes');
-app.use('/api/seed', seedRoutes);
